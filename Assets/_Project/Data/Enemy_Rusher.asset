@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c52294fcfe409245b4cd39d41b52a0d, type: 3}
+  m_Name: Enemy_Rusher
+  m_EditorClassIdentifier: MonsterKitchen.Runtime::MonsterKitchen.Data.EnemyDefinition
+  displayName: "\uB3CC\uACA9\uD615 \uBA39\uBCF4\uBABD"
+  kind: 1
+  spritesByElement:
+  - {fileID: 21300000, guid: b7b2db8df11fe584dab4d6cccff1c9b5, type: 3}
+  - {fileID: 21300000, guid: 60e41b3b57fc19549b4830b025177799, type: 3}
+  - {fileID: 21300000, guid: 7809fdd34e73e384eb0004cffc14cf3b, type: 3}
+  baseHp: 32
+  speed: 2.3
+  restaurantDamage: 1
+  scale: 0.9
+  crowdControlResist: 0
+  elementCycleSeconds: 0

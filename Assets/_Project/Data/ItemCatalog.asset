@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b30533ed1a5453e47a416b9751766467, type: 3}
+  m_Name: ItemCatalog
+  m_EditorClassIdentifier: MonsterKitchen.Runtime::MonsterKitchen.Kitchen.ItemCatalog
+  worldSprites:
+  - {fileID: 0}
+  - {fileID: 21300000, guid: a2839af8aa30a244ea546670a2095eb9, type: 3}
+  - {fileID: 21300000, guid: 24a2ea40cc52e6546a30171e3a079122, type: 3}
+  - {fileID: 21300000, guid: 3a6233f0b12d35c4a8037cb9613245ec, type: 3}
+  - {fileID: 21300000, guid: 4b1059665911ac3418f4959e2151e680, type: 3}
+  - {fileID: 21300000, guid: f006072b65b00a94ba28d7306b4cc617, type: 3}
+  - {fileID: 21300000, guid: 60ff00d11b7cb6245bacdb06c818ba60, type: 3}
+  - {fileID: 21300000, guid: 5e104a29450303046a87d41891d6fb15, type: 3}
+  - {fileID: 21300000, guid: e0d3f850e557c444f8f7beff6b929cc3, type: 3}
+  - {fileID: 21300000, guid: 1c099c9d6b5e03d4981294ada2ece0ce, type: 3}
+  - {fileID: 21300000, guid: b32816b77e99f264d8ee0d326269e334, type: 3}
+  icons:
+  - {fileID: 0}
+  - {fileID: 21300000, guid: 6bfd68f676a23fa429da6b1b85ac6cac, type: 3}
+  - {fileID: 21300000, guid: 6d068581794abe4449bdb802175e7f31, type: 3}
+  - {fileID: 21300000, guid: 790797c244557314d83f961ce8ba042d, type: 3}
+  - {fileID: 21300000, guid: d23a17227fe40094c80f2b819ffd76b3, type: 3}
+  - {fileID: 21300000, guid: 701d3cf820224fc41b0234310793e4bd, type: 3}
+  - {fileID: 21300000, guid: 15c90091c0c62b6459ec08dc1190be0b, type: 3}
+  - {fileID: 21300000, guid: 83cf6b92bbc0a6f44b1594249eae8c67, type: 3}
+  - {fileID: 21300000, guid: 256071ee41c9910418430de12ac69357, type: 3}
+  - {fileID: 21300000, guid: 69a58db0098faa142b6a5435016d32ac, type: 3}
+  - {fileID: 21300000, guid: 853206cb55c79554bb6f8cbe8e08099a, type: 3}

@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16c7744af965f384caa0bfc88c133eb1, type: 3}
+  m_Name: DirectionalSprites
+  m_EditorClassIdentifier: MonsterKitchen.Runtime::MonsterKitchen.Animation.DirectionalSprites
+  sets:
+  - key: chef_blue
+    down: {fileID: 21300000, guid: ccc7fbc559207f84193143656820b317, type: 3}
+    up: {fileID: 21300000, guid: d03f294a71aee8d4f81c9a2d7498ecdc, type: 3}
+    side: {fileID: 21300000, guid: 7fc5fcaab111f52469227fd361f0ccdb, type: 3}
+    sideFacesRight: 1
+  - key: chef_red
+    down: {fileID: 21300000, guid: eb688cc31966bb047bd8010937f7c895, type: 3}
+    up: {fileID: 21300000, guid: 26ba586b0d875eb4cb0e3e7cb0d05304, type: 3}
+    side: {fileID: 21300000, guid: a8f83d593216c654badaa2d0f82d9df0, type: 3}
+    sideFacesRight: 1
+  - key: enemy_normal_fire
+    down: {fileID: 21300000, guid: 90d7c509241e6d04da77dc7199fdb20a, type: 3}
+    up: {fileID: 21300000, guid: 0f8c0e5b19a070d42b85f680f0b2a934, type: 3}
+    side: {fileID: 21300000, guid: 7f89ee6957820f3499563d00f82b4e0d, type: 3}
+    sideFacesRight: 0
+  - key: enemy_normal_water
+    down: {fileID: 21300000, guid: 85edee168b39be0499c7f87d855690fa, type: 3}
+    up: {fileID: 21300000, guid: 7a251ed7a0dcb1b4787fa6fe95ff4f41, type: 3}
+    side: {fileID: 21300000, guid: c9cf503666265434d8c45b048a146dde, type: 3}
+    sideFacesRight: 0
+  - key: enemy_normal_grass
+    down: {fileID: 21300000, guid: eb81ff9e43831c747865465997e1751f, type: 3}
+    up: {fileID: 21300000, guid: 404fc9fecc3eee040a156f3d713f5e61, type: 3}
+    side: {fileID: 21300000, guid: 1fb03b315364b4949b5aaefffae9fd2e, type: 3}
+    sideFacesRight: 0
+  - key: enemy_rusher_fire
+    down: {fileID: 21300000, guid: 81cfc9b5c4882fb4c87b1ab2934c05af, type: 3}
+    up: {fileID: 21300000, guid: b23360e8fca066c408b93584c0c524db, type: 3}
+    side: {fileID: 21300000, guid: c8b4b427bda256d45845cd6a575d43a9, type: 3}
+    sideFacesRight: 0
+  - key: enemy_rusher_water
+    down: {fileID: 21300000, guid: 6225d8f54e724aa428e6e5fb0758e485, type: 3}
+    up: {fileID: 21300000, guid: b185d865b483bc54180a59a0d65d5db5, type: 3}
+    side: {fileID: 21300000, guid: 0177e56145f6be248b69c0262e4ecb96, type: 3}
+    sideFacesRight: 0
+  - key: enemy_rusher_grass
+    down: {fileID: 21300000, guid: 71b47050366873847b011699ae34e433, type: 3}
+    up: {fileID: 21300000, guid: 2a1ef400e4287064ca79b63e4855b795, type: 3}
+    side: {fileID: 21300000, guid: 36ac81ba16637b740b80c2fb08e40916, type: 3}
+    sideFacesRight: 0
+  - key: enemy_tank_fire
+    down: {fileID: 21300000, guid: f4d6fef25a4525b47b116912f31cc541, type: 3}
+    up: {fileID: 21300000, guid: 9b90c82ed45a6d94a918f163f87dc98a, type: 3}
+    side: {fileID: 21300000, guid: 118e59fa34db54c4eada09e57b50a4a7, type: 3}
+    sideFacesRight: 0
+  - key: enemy_tank_water
+    down: {fileID: 21300000, guid: 2343d9ef827863e418b6ee2390b824a1, type: 3}
+    up: {fileID: 21300000, guid: 0d82e2c37181a6c40b9a0fca56b0dae3, type: 3}
+    side: {fileID: 21300000, guid: 85f89aae1a56f9c41b7e4b75d8ab0517, type: 3}
+    sideFacesRight: 0
+  - key: enemy_tank_grass
+    down: {fileID: 21300000, guid: d7994cb8855b426478efef0a90441726, type: 3}
+    up: {fileID: 21300000, guid: d517fe7f0936fa34bbe4e75b23993151, type: 3}
+    side: {fileID: 21300000, guid: cf1040cd573023d4eb86282d793fea0d, type: 3}
+    sideFacesRight: 0
+  - key: enemy_boss_fire
+    down: {fileID: 21300000, guid: ee1ca97a255e467459a7ebacb2e43bf0, type: 3}
+    up: {fileID: 21300000, guid: d4d4bff2c84be0a4d96d731d8f8caaa0, type: 3}
+    side: {fileID: 21300000, guid: eb8ebbea451e1c84da0f1695c3089cb4, type: 3}
+    sideFacesRight: 0
+  - key: enemy_boss_water
+    down: {fileID: 21300000, guid: e01618f0043160940a64ba1329b11e87, type: 3}
+    up: {fileID: 21300000, guid: f85d03efc4d2ff249a4ad5a34993863d, type: 3}
+    side: {fileID: 21300000, guid: f8e1e621e1cc1044e9f35d1f2ac77807, type: 3}
+    sideFacesRight: 0
+  - key: enemy_boss_grass
+    down: {fileID: 21300000, guid: 6fb37c4920e52784f8010c42502fc9a1, type: 3}
+    up: {fileID: 21300000, guid: 1c8ee852f28132248be06bc5f4906b85, type: 3}
+    side: {fileID: 21300000, guid: d6e71c39fc8273a449ba96e705152f46, type: 3}
+    sideFacesRight: 0
